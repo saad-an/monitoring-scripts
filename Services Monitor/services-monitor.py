@@ -1,4 +1,3 @@
-
 import os
 import sys
 import csv
@@ -10,6 +9,8 @@ from fpdf import FPDF
 from fpdf.fonts import FontFace
 from fpdf.enums import XPos, YPos
 
+
+# * / ===== / ===== / ===== / ===== / CONSTANTS / ===== / ===== / ===== / ===== /
 
 if getattr(sys, "frozen", False):
     BASE_DIR = os.path.dirname(sys.executable)
@@ -635,4 +636,3 @@ if __name__ == "__main__":
         print(f"\nERROR: {error}")
 
         input("\nPress ENTER to exit...")
-    
