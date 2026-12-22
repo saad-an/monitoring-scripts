@@ -22,18 +22,29 @@ CSV File: [`services.csv`](./services.csv)
 > ## Converting the script into an executable file
 > You can also convert the script into a standalone executable (.exe) file with `pyinstaller`.
 > - Install `pyinstaller` module.
+> ```bash
+> pip install pyinstaller
+> ```
 > - Navigate to your script's folder
-> - Run `pyinstaller --onefile services.monitor.py` in the terminal
+> - Generate the executable file:
+> ```bash
+> pyinstaller --onefile services-monitor.py
+> ```
 >>  Note: Keep the CSV and the generated EXE file into the same directory before running.
 
 ## Installation
-1. Clone this repository:\
-`git clone https://github.com/saad-an/some-stuffs.git`
-2. Navigate to the project directory:\
-`cd Services Monitor`
-
-3. Install the required dependencies:\
-`pip install -r requirements.txt`
+1. Clone this repository:
+```bash
+git clone https://github.com/saad-an/some-stuffs.git
+```
+2. Navigate to the directory:
+```bash
+cd Services Monitor
+```
+3. Install the required dependencies:
+```bash
+pip install -r requirements.txt
+```
 
 ## Configuration
 Add the names of the Windows services you want to monitor
@@ -44,8 +55,10 @@ to `services.csv` along with a display name.
 | Spooler      | Print Spooler |
 
 ## Usage
-Run the following command from the project directory:
-`python services-monitor.py`
+Run the following command from the directory:
+```bash
+python services-monitor.py
+```
 
 The script will make a separate directory named `services_logs`, containing:\
 **Database**: `services_data.db` - Stores monitoring data.\
