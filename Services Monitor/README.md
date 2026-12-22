@@ -35,7 +35,7 @@ CSV File: [`services.csv`](./services.csv)
 ## Installation
 1. Clone this repository:
 ```bash
-git clone https://github.com/saad-an/some-stuffs.git
+git clone https://github.com/saad-an/monitoring-scripts.git
 ```
 2. Navigate to the directory:
 ```bash

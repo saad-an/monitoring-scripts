@@ -30,7 +30,7 @@ Python Script: [`events-monitor.py`](./events-monitor.py)
 ## Installation
 1. Clone this repository:
 ```bash
-git clone https://github.com/saad-an/some-stuffs.git
+git clone https://github.com/saad-an/monitoring-scripts.git
 ```
 2. Navigate to the directory:
 ```bash
