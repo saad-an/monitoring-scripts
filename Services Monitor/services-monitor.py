@@ -16,7 +16,7 @@ if getattr(sys, "frozen", False):
 else:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-LOG_FOLDER = r"./services_logs"
+LOG_FOLDER = os.path.join(BASE_DIR, "services_logs")
 
 DB_PATH = os.path.join(LOG_FOLDER, "services_data.db")
 
