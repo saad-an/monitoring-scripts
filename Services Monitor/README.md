@@ -1,5 +1,7 @@
 # Windows Services Monitor
 
+[<< Back to main repository](../README.md)
+
 **This Python script monitors the status of Windows services listed in a CSV file and generates a PDF report containing their statuses.**
 
 **Services that are found to be down are recorded in a database, along with their downtime, uptime, and total outage duration.**
@@ -39,7 +41,7 @@ git clone https://github.com/saad-an/monitoring-scripts.git
 ```
 2. Navigate to the directory:
 ```bash
-cd Services Monitor
+cd "Services Monitor"
 ```
 3. Install the required dependencies:
 ```bash
@@ -64,3 +66,7 @@ The script will make a separate directory named `services_logs`, containing:\
 **Database**: `services_data.db` - Stores monitoring data.\
 **Live Status PDF**: `services_monitor_live.pdf` - Displays live service statuses.\
 **Historical PDF Reports**: 12 hour monitoring reports in the format `services_monitor_start_time---end_time.pdf`
+
+---
+
+[<< **Back to main repository**](../README.md)

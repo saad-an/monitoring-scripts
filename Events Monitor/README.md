@@ -1,5 +1,7 @@
 # Windows Event Log Monitor
 
+[<< Back to main repository](../README.md)
+
 **Windows Events Log Monitor is a monitoring tool to collect events from the Windows Event Log and automatically generate PDF reports containing Warnings, Errors, and Critical events.**
 
 Python Script: [`events-monitor.py`](./events-monitor.py)
@@ -34,7 +36,7 @@ git clone https://github.com/saad-an/monitoring-scripts.git
 ```
 2. Navigate to the directory:
 ```bash
-cd Events Monitor
+cd "Events Monitor"
 ```
 3. Install the required dependencies:
 ```bash
@@ -56,3 +58,7 @@ eventcreate /ID 1 /L APPLICATION /T ERROR /SO TestEvent /D "Application Error"
 
 The script will make a separate directory named `events_logs`, containing:\
 **PDF Reports**: Warning, error, or critical reports from the hour in the following PDF format: `events_log_YEAR-MONTH-DATE_HOUR.pdf`
+
+---
+
+[<< **Back to main repository**](../README.md)
