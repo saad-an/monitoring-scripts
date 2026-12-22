@@ -17,7 +17,7 @@ if getattr(sys, "frozen", False):
 else:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-LOG_FOLDER = os.path.join(BASE_DIR, "services_logs")
+LOG_FOLDER = os.path.join(BASE_DIR, "services-logs")
 
 DB_PATH = os.path.join(LOG_FOLDER, "services_data.db")
 
@@ -232,7 +232,7 @@ def get_service_status(name): # & Gets service's status
 
 # * / ===== / ===== / ===== / ===== / PDF / ===== / ===== / ===== / ===== /
 
-def clean_text(value): # & Cleanes text
+def clean_text(value): # & Cleans text
     return str(value).encode(
         "latin-1", "replace"
     ).decode("latin-1")
