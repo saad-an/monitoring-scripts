@@ -47,5 +47,12 @@ Run the following command from the project directory:
 python events-monitor.py
 ```
 
+## Testing
+To test the monitor, create an event via the terminal, open your terminal in administrator mode and run the following:
+```bash
+eventcreate /ID 1 /L APPLICATION /T ERROR /SO TestEvent /D "Application Error"
+```
+
+
 The script will make a separate directory named `events_logs`, containing:\
 **PDF Reports**: Warning, error, or critical reports from the hour in the following PDF format: `events_log_YEAR-MONTH-DATE_HOUR.pdf`
