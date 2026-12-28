@@ -1,2 +1,11 @@
 service_name,display_name
 Spooler,Print Spooler
+VaultSvc,Credential Manager
+Fax,Fax
+TermService,Remote Desktop Services
+SysMain,SysMain
+Themes,Themes
+WebClient,WebClient
+LanmanServer,Server
+PhoneSvc,Phone Service
+DusmSvc,Data Usage
